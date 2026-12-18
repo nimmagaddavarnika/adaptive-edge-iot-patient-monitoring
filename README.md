@@ -176,14 +176,40 @@ There is also a headless monitor: `python -m rpm.monitor --scenario "Heart attac
 
 ## Screenshots
 
-**Live sensor dashboard (finger detection, BPM, IR value, ECG lead status)**
-![Dashboard overview](images/dashboard-overview.jpeg)
+All screenshots below were taken with the dashboard's built-in **Simulator** (no patient data),
+so the signals and alerts show how the system behaves, not clinical results.
 
-**PPG waveform (AC component) and heart rate trend**
-![PPG waveform and BPM trend](images/ppg-waveform-bpm-trend.jpeg)
+### Live monitor
 
-**AD8232 ECG waveform (smoothed), captured with good electrode contact**
-![ECG waveform](images/ecg-waveform.jpeg)
+**Resting, everything normal**
+![Live monitor, resting](images/01-live-monitor-normal.jpg)
 
-**MPU6050 motion data during activity**
-![Motion data](images/motion-data.jpeg)
+**Running: heart rate is judged against the activity, so there is no false alarm**
+![Live monitor, running](images/02-live-monitor-running.jpg)
+
+**Simulated ST-elevation pattern: the clinical rule raises a CRITICAL alert**
+![Live monitor, ST elevation alert](images/03-live-monitor-st-elevation-alert.jpg)
+
+### Signals and trends
+
+**ECG with detected heartbeats, PPG, motion and the AI assessment**
+![ECG, PPG, motion and SHAP](images/04-ecg-ppg-motion-and-shap.jpg)
+
+**While running, heartbeat-shape analysis is paused because movement noise can imitate ST changes**
+![Running signals and trend](images/05-running-signals-and-trend.jpg)
+
+### Explainability
+
+**SHAP: which measurements pushed the AI towards its answer**
+![SHAP explanation](images/06-normal-shap-explanation.jpg)
+
+**LIME: a simple local model around one reading, plus the heart-rate and probability trend**
+![LIME explanation and trend](images/07-lime-explanation-and-trend.jpg)
+
+### How it decides and how well it works
+
+**The three components behind each decision, and what the device can and cannot see**
+![How it decides](images/08-how-it-decides.jpg)
+
+**Model card: results on real ECGs from PTB-XL (50 Hz device model)**
+![Model card](images/09-model-card.jpg)
