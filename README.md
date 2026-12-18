@@ -1,4 +1,6 @@
-# Adaptive Edge-IoT Remote Patient Monitoring — Explainable, Motion-Aware Cardiac Monitoring (research prototype, not a medical device)
+# Adaptive Edge-IoT Patient Monitoring
+
+**Explainable, motion-aware cardiac monitoring prototype** · ESP32 · ECG + PPG + IMU · PTB-XL · SHAP/LIME · Streamlit
 
 A low-cost wearable (ESP32 + single-lead ECG + PPG + motion sensor) that watches for
 heart-attack warning patterns and dangerous rhythms, **knows what the wearer is doing**
