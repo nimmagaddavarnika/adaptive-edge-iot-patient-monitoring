@@ -52,7 +52,7 @@ void setup() {
 
   // MAX30102
   Serial.println("Starting MAX30102...");
-  if (!particleSensor.begin(Wire, I2C_SPEED_FAST)) {
+  if (!particleSensor.begin(Wire, I2C_SPEED_STANDARD)) {
     Serial.println("MAX30102 not found. Check wiring.");
     while (1);
   }

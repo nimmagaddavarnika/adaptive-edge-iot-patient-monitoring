@@ -1,0 +1,78 @@
+{
+  "accuracy": 0.6806311207834603,
+  "balanced_accuracy": 0.6476827079304034,
+  "macro_auc": 0.8659804817722686,
+  "per_class_auc": {
+    "NORMAL": 0.8913984441336449,
+    "HEART ATTACK (MI)": 0.7992493440063773,
+    "ISCHEMIA / ST-T CHANGE": 0.8182360742705571,
+    "ARRHYTHMIA (AF/FLUTTER)": 0.9550380646784951
+  },
+  "mi_vs_normal": {
+    "auc": 0.8935917449453213,
+    "sensitivity": 0.7391304347826086,
+    "specificity": 0.886438809261301
+  },
+  "abnormal_vs_normal": {
+    "auc": 0.8913984441336449,
+    "sensitivity": 0.8539205155746509,
+    "specificity": 0.7265711135611908
+  },
+  "report": {
+    "NORMAL": {
+      "precision": 0.7885416666666667,
+      "recall": 0.834619625137817,
+      "f1-score": 0.8109266202463846,
+      "support": 907.0
+    },
+    "HEART ATTACK (MI)": {
+      "precision": 0.6320754716981132,
+      "recall": 0.5066162570888468,
+      "f1-score": 0.5624344176285414,
+      "support": 529.0
+    },
+    "ISCHEMIA / ST-T CHANGE": {
+      "precision": 0.516320474777448,
+      "recall": 0.5272727272727272,
+      "f1-score": 0.5217391304347826,
+      "support": 330.0
+    },
+    "ARRHYTHMIA (AF/FLUTTER)": {
+      "precision": 0.4444444444444444,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.5502645502645502,
+      "support": 72.0
+    },
+    "accuracy": 0.6806311207834603,
+    "macro avg": {
+      "precision": 0.5953455143966682,
+      "recall": 0.6476827079304034,
+      "f1-score": 0.6113411796435647,
+      "support": 1838.0
+    },
+    "weighted avg": {
+      "precision": 0.6811539569485997,
+      "recall": 0.6806311207834603,
+      "f1-score": 0.6772748705938494,
+      "support": 1838.0
+    }
+  },
+  "model": "Random Forest",
+  "lead": "II",
+  "fs": 100,
+  "n_train": 14713,
+  "n_val": 1832,
+  "n_test": 1838,
+  "usable_fraction": 0.983468863684999,
+  "class_counts": {
+    "NORMAL": 8979,
+    "HEART ATTACK (MI)": 5297,
+    "ISCHEMIA / ST-T CHANGE": 3175,
+    "ARRHYTHMIA (AF/FLUTTER)": 932
+  },
+  "mi_detected_by_location": {
+    "anterior": 0.7673267326732673,
+    "inferior": 0.7611464968152867,
+    "lateral/posterior": 0.7692307692307693
+  }
+}
